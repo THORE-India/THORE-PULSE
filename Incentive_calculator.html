@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>THORE PULSE – Incentive Calculator FY 2026–27</title>
+<meta name="claude:search" content="Mobile-first incentive calculator for THORE sales teams in the THORE PULSE white and royal-blue style. Add bookings to see revenue sharing, kicker and FOS with step-by-step working, pass-back, SDR and collection holds, plus a plan guide.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F8FAFC;--surface:#FFFFFF;--surface2:#F8FAFC;--border:#E2E8F0;--border-mid:#CBD5E1;--primary:#1E40AF;--primary-strong:#1D4ED8;--primary-soft:#DBEAFE;--red:#DC2626;--red-bg:#FEF2F2;--orange:#D97706;--orange-bg:#FFFBEB;--green:#059669;--green-bg:#ECFDF5;--text:#0F172A;--text-muted:#64748B;--text-dim:#475569;--radius:16px;--radius-sm:9px;--shadow:0 20px 50px rgba(15,23,42,.14),0 8px 24px rgba(15,23,42,.06);color-scheme:light;box-sizing:border-box}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{font-family:'Inter',ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;font-size:15px}
+.pa{background:linear-gradient(90deg,#1E3A8A,#D4A853 55%,#DC2626);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.main-header{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid var(--border);box-shadow:0 2px 10px rgba(15,23,42,.06);padding-top:env(safe-area-inset-top,0px)}
+.header-inner{max-width:680px;margin:0 auto;padding:.8rem 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand-text h1{font-family:'DM Serif Display',serif;font-size:1.15rem;font-weight:700;line-height:1.1;letter-spacing:.04em}
+.brand-text p{font-size:.62rem;color:var(--text-muted);letter-spacing:.06em;text-transform:uppercase;margin-top:2px}
+.fy{font-size:.68rem;font-weight:700;color:var(--primary-strong);background:var(--primary-soft);padding:.3rem .6rem;border-radius:99px;letter-spacing:.05em;white-space:nowrap}
+.pulse-line-svg{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:12px;overflow:visible;pointer-events:none}
+.pulse-line-path{fill:none;stroke:#1E3A8A;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.5;stroke-dasharray:60 480;animation:pt 3.6s linear infinite;filter:drop-shadow(0 0 3px rgba(212,168,83,.5))}
+@keyframes pt{0%{stroke-dashoffset:540;stroke:#1E3A8A}50%{stroke:#D4A853}100%{stroke-dashoffset:-540;stroke:#DC2626}}
+@media(prefers-reduced-motion:reduce){.pulse-line-path{animation:none}}
+.tabs{display:flex;gap:6px;max-width:680px;margin:0 auto;padding:12px 12px 0}
+.tabs button{flex:1;padding:.7rem;border:1.5px solid var(--border-mid);background:#fff;color:var(--text-muted);border-radius:var(--radius-sm);font:700 .78rem 'Inter',sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;min-height:44px}
+.tabs button.on{background:var(--primary-strong);border-color:var(--primary-strong);color:#fff}
+main{max-width:680px;margin:0 auto;padding:12px 12px 1rem}
+.form-card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);margin-bottom:14px}
+.form-head{background:linear-gradient(135deg,rgba(30,64,175,.08),rgba(212,168,83,.10));border-bottom:1px solid var(--border);padding:1.4rem 1rem;text-align:center}
+.form-head-title{font-family:'DM Serif Display',serif;font-size:1.45rem;color:var(--primary);letter-spacing:.04em}
+.form-head-sub{font-size:.74rem;color:var(--text-muted);margin-top:.3rem;letter-spacing:.06em;text-transform:uppercase}
+.form-body{padding:1.1rem 1rem}
+.section-title{display:flex;align-items:center;gap:10px;margin:1.2rem 0 .8rem;font-size:.68rem;font-weight:700;color:var(--primary-strong);letter-spacing:.12em;text-transform:uppercase}
+.section-title::before,.section-title::after{content:'';flex:1;height:1px;background:var(--border-mid)}
+.section-title:first-child{margin-top:0}
+.field{display:flex;flex-direction:column;gap:.4rem;margin-bottom:.9rem}
+.field label,.lbl{font-size:.7rem;font-weight:600;color:var(--text-dim);letter-spacing:.07em;text-transform:uppercase}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+input[type=text],input[type=number],input[type=month],select{width:100%;padding:.8rem .9rem;background:#fff;border:1.5px solid var(--border-mid);border-radius:var(--radius-sm);color:var(--text);font:.95rem 'Inter',sans-serif;outline:none;-webkit-appearance:none;appearance:none;box-shadow:0 1px 2px rgba(15,23,42,.05);min-height:44px}
+input:focus,select:focus{border-color:var(--primary-strong);box-shadow:0 0 0 3px rgba(37,99,235,.14)}
+input::placeholder{color:#94A3B8;font-size:.88rem}
+select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23475569' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:36px}
+.hint{font-size:.74rem;color:var(--text-muted)}
+.chk{display:flex;align-items:center;gap:.7rem;padding:.7rem .8rem;background:#fff;border:1.5px solid var(--border-mid);border-radius:var(--radius-sm);cursor:pointer;margin-bottom:.6rem;user-select:none}
+.chk:has(input:checked){border-color:var(--primary-strong);background:var(--primary-soft)}
+.chk input{width:20px;height:20px;appearance:none;-webkit-appearance:none;border:2px solid var(--border-mid);border-radius:4px;background:#fff;position:relative;flex:none;cursor:pointer}
+.chk input:checked{background:var(--primary-strong);border-color:var(--primary-strong)}
+.chk input:checked::after{content:'✓';position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:12px;font-weight:700}
+.chk span{font-size:.88rem;font-weight:500;color:var(--text-dim)}
+.chk small{display:block;font-size:.72rem;color:var(--text-muted);font-weight:400}
+.btn{width:100%;padding:.9rem 1.2rem;border:none;border-radius:var(--radius-sm);font:700 .9rem 'Inter',sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;min-height:48px}
+.btn-primary{background:var(--primary-strong);color:#fff;box-shadow:0 4px 12px rgba(30,64,175,.2)}
+.btn-secondary{background:#fff;border:1.5px solid var(--border-mid);color:var(--text-dim)}
+.x{float:right;border:0;background:none;color:var(--red);font:600 .75rem 'Inter',sans-serif;letter-spacing:.05em;text-transform:uppercase;cursor:pointer;padding:.2rem}
+.bk{font-family:'DM Serif Display',serif;font-size:1.1rem;color:var(--primary)}
+.res{background:var(--surface2);border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:.7rem .8rem;margin-top:1rem}
+.ln{display:flex;justify-content:space-between;gap:.6rem;padding:.25rem 0;font-size:.9rem}
+.ln span{color:var(--text-dim)}
+.tot{border-top:1px solid var(--border-mid);margin-top:.3rem;padding-top:.5rem;font-weight:800}
+.chip{display:inline-block;padding:.1rem .55rem;border-radius:99px;font-size:.66rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;background:var(--orange-bg);color:var(--orange);border:1px solid #FDE68A;margin-left:.3rem}
+.chip.ok{background:var(--green-bg);color:var(--green);border-color:#A7F3D0}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--primary-strong);font-weight:700;font-size:.8rem;letter-spacing:.04em}
+.st{list-style:none;counter-reset:s;margin-top:.4rem}
+.st li{counter-increment:s;position:relative;padding:.5rem 0 .5rem 1.9rem;font-size:.82rem;color:var(--text-dim);border-bottom:1px solid var(--border)}
+.st li:last-child{border:0}
+.st li::before{content:counter(s);position:absolute;left:0;top:.5rem;width:1.3rem;height:1.3rem;border-radius:50%;background:var(--primary-strong);color:#fff;font-size:.68rem;font-weight:700;display:grid;place-items:center}
+.st b{color:var(--text)}
+.note{background:var(--primary-soft);border-left:4px solid var(--primary-strong);border-radius:var(--radius-sm);padding:.6rem .8rem;font-size:.82rem;color:var(--text-dim);margin:.6rem 0}
+.note.warn{background:var(--orange-bg);border-left-color:var(--orange)}
+.sum .ln{padding:.5rem 0;border-bottom:1px solid var(--border)}
+.sum .ln:last-child{border:0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.8rem}
+th,td{padding:.45rem .4rem;border-bottom:1px solid var(--border);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--text-muted);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid var(--border);box-shadow:0 -4px 16px rgba(15,23,42,.08);padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom,0px))}
+.bar>div{max-width:680px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+.bar small{display:block;font-size:.62rem;color:var(--text-muted);letter-spacing:.07em;text-transform:uppercase}
+.bar .a{font-size:1.5rem;font-weight:800;color:var(--primary-strong);font-variant-numeric:tabular-nums}
+.bar .h{font-weight:700;color:var(--orange);font-variant-numeric:tabular-nums}
+footer{text-align:center;padding:1.2rem 1rem calc(5.5rem + env(safe-area-inset-bottom,0px));font-size:.74rem;color:var(--text-muted);border-top:1px solid var(--border);background:#fff;margin-top:1rem}
+.hide{display:none!important}
+ul.rl{padding-left:1.1rem;font-size:.88rem;color:var(--text-dim)}
+</style>
+</head>
+<body>
+<header class="main-header">
+<div class="header-inner">
+<div class="brand-text"><h1>THORE <span class="pa">PULSE</span></h1><p>Business Performance &amp; Intelligence System</p></div>
+<div class="fy">FY 2026–27</div>
+</div>
+<svg class="pulse-line-svg" viewBox="0 0 600 20" preserveAspectRatio="none" aria-hidden="true"><path class="pulse-line-path" d="M0,10 L140,10 L158,10 L168,-4 L180,24 L192,0 L204,10 L222,10 L600,10"/></svg>
+</header>
+<div class="tabs"><button id="t1" class="on">Calculator</button><button id="t2">Plan Guide</button></div>
+<main>
+<section id="calc">
+<div class="form-card">
+<div class="form-head"><div class="form-head-title">Incentive Calculator</div><div class="form-head-sub">Revenue Sharing + Kicker + FOS</div></div>
+<div class="form-body">
+<div class="section-title">Your role</div>
+<select id="role"><option value="exec">Sales Executive (8%)</option><option value="tl">Team Leader (4%)</option><option value="mtl">Master Team Leader (2%)</option></select>
+<div class="hint" style="margin-top:.4rem">Team Leaders and MTLs: enter your team’s bookings to see your share.</div>
+</div></div>
+<div id="list"></div>
+<button class="btn btn-secondary" id="add" style="margin-bottom:14px">+ Add another booking</button>
+<div class="form-card sum"><div class="form-head" style="padding:.9rem"><div class="form-head-title" style="font-size:1.15rem">Total Summary</div></div><div class="form-body" id="sum"></div></div>
+<div class="note warn">This is an estimate based on the plan. Final payout is subject to SDR, collections and company approval.</div>
+</section>
+
+<section id="guide" class="hide">
+<div class="form-card"><div class="form-body">
+<div class="section-title">How it works</div>
+<p style="font-size:.9rem;color:var(--text-dim)">Total incentive = <b>Revenue Sharing</b> + <b>Kicker</b> (Focused projects only) + <b>FOS</b> (your share after the cap).</p>
+<div class="section-title">1. Revenue sharing</div>
+<p style="font-size:.88rem;color:var(--text-dim);margin-bottom:.5rem">Revenue is always taken at <b>2%</b> of the booking value. If a pass-back was given, it is deducted from this revenue first. Then your share applies:</p>
+<table><tr><th>Role</th><th>Share</th></tr><tr><td>Sales Executive</td><td>8%</td></tr><tr><td>Team Leader</td><td>4%</td></tr><tr><td>Master Team Leader</td><td>2%</td></tr></table>
+<div class="note">Example: ₹2 Cr booking → ₹4,00,000 revenue. With a ₹50,000 pass-back → ₹3,50,000. Executive 8% = <b>₹28,000</b>.</div>
+<div class="section-title">2. FOS &amp; distribution</div>
+<p style="font-size:.88rem;color:var(--text-dim);margin-bottom:.5rem">The Executive’s FOS is capped at <b>₹10,000</b> per booking. Anything above goes up the hierarchy: TL ₹5,000, then MTL ₹5,000, then PNL ₹5,000, and the rest to the Company.</p>
+<div class="scroll"><table id="fostbl"></table></div>
+<div class="note warn">No FOS is paid on a booking where a pass-back was given.</div>
+<div class="section-title">3. Kicker (Focused only)</div>
+<table><tr><th>Focused bookings in the month</th><th>Per booking</th></tr><tr><td>1 to 4</td><td>₹10,000</td></tr><tr><td>5 or more</td><td>₹15,000</td></tr></table>
+<p style="font-size:.88rem;color:var(--text-dim);margin-top:.5rem">Executive gets 75% and the Team Leader gets 25%. If Presales was involved, the kicker goes to Presales instead.</p>
+<div class="section-title">4. Holds</div>
+<div class="note warn">If the developer’s <b>collection is not received</b> or <b>SDR is not completed</b>, only the kicker is released. Revenue sharing and FOS stay on hold until it is done.</div>
+<div class="section-title">Key rules</div>
+<ul class="rl"><li>Payout dates: 20 Jun, 20 Aug, 20 Oct, 20 Dec 2026; 20 Feb, 20 Apr 2027.</li><li>Collections must be received on or before the 10th of the release month.</li><li>Kicker is released at ₹5,000 per month per deal.</li><li>Resign, abscond or termination in the period means no payout for that period.</li><li>No TDS is deducted; tax is your responsibility.</li><li>Presales: ₹250 per qualified Focused site visit, minimum 10 visits a month.</li></ul>
+</div></div>
+</section>
+</main>
+<footer><p>Copyright © 2026 The House of Real Estate. All rights reserved.</p><p style="margin-top:4px">Engineered by Operations Department, THORE</p></footer>
+<div class="bar"><div><div><small>Total payable</small><span class="a" id="barTot">₹0</span></div><div style="text-align:right"><small>On hold</small><span class="h" id="barHold">₹0</span></div></div></div>
+
+<script>
+const R={exec:{n:"Sales Executive",p:8},tl:{n:"Team Leader",p:4},mtl:{n:"Master Team Leader",p:2}};
+const CAPS=[10000,5000,5000,5000];
+const inr=n=>"₹"+Math.round(n).toLocaleString("en-IN");
+const dist=f=>{let l=f,o=[];for(const c of CAPS){const a=Math.min(l,c);o.push(a);l-=a}o.push(l);return o};
+const words=v=>v>=1e7?"≈ ₹"+(v/1e7).toFixed(2)+" Cr":v>=1e5?"≈ ₹"+(v/1e5).toFixed(2)+" Lakh":"";
+const $=id=>document.getElementById(id);
+const mon=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")};
+let seq=0,B=[];
+
+function addBooking(){
+  const b={id:++seq,month:mon(),type:"focused",value:"",pb:false,pba:"",fos:"",pre:false,sdr:true,col:true};
+  B.push(b);
+  const d=document.createElement("div");d.className="form-card";d.id="c"+b.id;
+  d.innerHTML=`<div class="form-body"><button class="x">Remove</button><div class="bk">Booking <span class="no"></span></div>
+  <div class="section-title">Booking details</div>
+  <div class="row"><div class="field"><label>Booking month</label><input type="month" data-k="month" value="${b.month}"></div>
+  <div class="field"><label>Project type</label><select data-k="type"><option value="focused">Focused</option><option value="non">Non-focused</option></select></div></div>
+  <div class="field"><label>Booking value (₹)</label><input type="number" inputmode="numeric" data-k="value" placeholder="e.g. 20000000"><div class="hint wd"></div></div>
+  <div class="field"><label>FOS amount on this booking (₹)</label><input type="number" inputmode="numeric" data-k="fos" placeholder="0"></div>
+  <div class="section-title">Conditions</div>
+  <label class="chk"><input type="checkbox" data-k="pb"><span>Pass-back given?<small>Deducted from revenue; no FOS is paid</small></span></label>
+  <div class="field pba hide"><label>Pass-back amount (₹)</label><input type="number" inputmode="numeric" data-k="pba" placeholder="e.g. 50000"></div>
+  <label class="chk pre"><input type="checkbox" data-k="pre"><span>Presales involved?<small>Kicker goes to Presales</small></span></label>
+  <label class="chk"><input type="checkbox" data-k="sdr" checked><span>SDR completed by developer?<small>Not needed for Lodha and Godrej, so keep it ticked for those</small></span></label>
+  <label class="chk"><input type="checkbox" data-k="col" checked><span>Developer collection received?<small>If not, revenue sharing and FOS are held</small></span></label>
+  <div class="res"></div></div>`;
+  d.querySelector(".x").onclick=()=>{B=B.filter(x=>x!==b);d.remove();if(!B.length)addBooking();update()};
+  const h=e=>{const k=e.target.dataset.k;if(!k)return;b[k]=e.target.type==="checkbox"?e.target.checked:e.target.value;update()};
+  d.addEventListener("input",h);d.addEventListener("change",h);
+  $("list").appendChild(d);update();
+}
+
+function calc(b,kc,role){
+  const rate=R[role].p,v=+b.value||0,rev=v*0.02;
+  const pba=b.pb?Math.min(+b.pba||0,rev):0,net=rev-pba,rs=net*rate/100;
+  const S=[];
+  S.push(`<b>Revenue</b> at 2% = ${inr(v)} × 2% = <b>${inr(rev)}</b>`);
+  if(b.pb)S.push(`<b>Pass-back</b> deducted: ${inr(rev)} − ${inr(pba)} = <b>${inr(net)}</b> net revenue`);
+  S.push(`<b>Revenue sharing</b> = ${inr(net)} × ${rate}% (${R[role].n}) = <b>${inr(rs)}</b>`);
+  let kick=0;
+  if(b.type!=="focused")S.push("<b>Kicker</b>: not applicable (non-focused project) = ₹0");
+  else if(b.pre)S.push("<b>Kicker</b>: Presales was involved, so it goes to Presales = ₹0 for you");
+  else{const per=kc>=5?15000:10000,sh=role==="exec"?.75:role==="tl"?.25:0;kick=per*sh;
+    S.push(`<b>Kicker</b>: ${kc} focused booking${kc>1?"s":""} this month → ${inr(per)} each. Your share ${sh*100}% = <b>${inr(kick)}</b>`)}
+  let fos=0;const f=+b.fos||0;
+  if(b.pb)S.push("<b>FOS</b>: pass-back was given, so no FOS is paid = ₹0");
+  else if(f<=0)S.push("<b>FOS</b>: no FOS amount entered = ₹0");
+  else{const d=dist(f),i=role==="exec"?0:role==="tl"?1:2;fos=d[i];
+    S.push(`<b>FOS split</b> of ${inr(f)}: Executive ${inr(d[0])} · TL ${inr(d[1])} · MTL ${inr(d[2])} · PNL ${inr(d[3])} · Company ${inr(d[4])}`);
+    S.push(`<b>Your FOS</b> (${R[role].n}) = <b>${inr(fos)}</b>`)}
+  const hold=!b.col||!b.sdr,held=hold?rs+fos:0;
+  if(hold)S.push(`<b>On hold</b>: ${!b.sdr&&!b.col?"SDR and collection are":!b.sdr?"SDR is":"collection is"} pending, so only the kicker is released. Revenue sharing + FOS = <b>${inr(held)}</b> held`);
+  return{rs,kick,fos,hold,held,pay:rs+kick+fos-held,S};
+}
+
+function update(){
+  const role=$("role").value,cnt={};
+  B.forEach(b=>{if(b.type==="focused")cnt[b.month]=(cnt[b.month]||0)+1});
+  let T={rs:0,kick:0,fos:0,pay:0,hold:0};
+  B.forEach((b,i)=>{
+    const c=calc(b,cnt[b.month]||1,role),el=$("c"+b.id);
+    el.querySelector(".no").textContent="#"+(i+1);
+    el.querySelector(".wd").textContent=words(+b.value||0);
+    el.querySelector(".pba").classList.toggle("hide",!b.pb);
+    el.querySelector(".pre").classList.toggle("hide",b.type!=="focused");
+    el.querySelector(".res").innerHTML=`<div class="ln"><span>Revenue sharing</span><b>${inr(c.rs)}</b></div><div class="ln"><span>Kicker</span><b>${inr(c.kick)}</b></div><div class="ln"><span>FOS</span><b>${inr(c.fos)}</b></div><div class="ln tot"><span>Payable now ${c.hold?'<span class="chip">Part on hold</span>':'<span class="chip ok">Payable</span>'}</span><span>${inr(c.pay)}</span></div>${c.hold?`<div class="ln"><span>On hold</span><b style="color:var(--orange)">${inr(c.held)}</b></div>`:""}<details><summary>How is this calculated?</summary><ol class="st">${c.S.map(s=>"<li>"+s+"</li>").join("")}</ol></details>`;
+    T.rs+=c.rs;T.kick+=c.kick;T.fos+=c.fos;T.pay+=c.pay;T.hold+=c.held;
+  });
+  $("sum").innerHTML=`<div class="ln"><span>Bookings</span><b>${B.length}</b></div><div class="ln"><span>Revenue sharing</span><b>${inr(T.rs)}</b></div><div class="ln"><span>Kicker</span><b>${inr(T.kick)}</b></div><div class="ln"><span>FOS</span><b>${inr(T.fos)}</b></div><div class="ln"><span>Gross incentive</span><b>${inr(T.rs+T.kick+T.fos)}</b></div><div class="ln"><span>On hold (SDR / collection)</span><b style="color:var(--orange)">${inr(T.hold)}</b></div><div class="ln"><span><b>Payable now</b></span><b style="color:var(--primary-strong)">${inr(T.pay)}</b></div>`;
+  $("barTot").textContent=inr(T.pay);$("barHold").textContent=inr(T.hold);
+}
+$("add").onclick=addBooking;$("role").onchange=update;
+function tab(n){$("calc").classList.toggle("hide",n!==1);$("guide").classList.toggle("hide",n!==2);$("t1").classList.toggle("on",n===1);$("t2").classList.toggle("on",n===2);window.scrollTo(0,0)}
+$("t1").onclick=()=>tab(1);$("t2").onclick=()=>tab(2);
+let h="<tr><th>FOS</th><th>Exec</th><th>TL</th><th>MTL</th><th>PNL</th><th>Co.</th></tr>";
+for(let f=10000;f<=40000;f+=5000){const d=dist(f);h+="<tr><td>"+inr(f)+"</td>"+d.map(x=>"<td>"+(x?inr(x):"—")+"</td>").join("")+"</tr>"}
+$("fostbl").innerHTML=h;
+addBooking();
+</script>
+</body>
+</html>
